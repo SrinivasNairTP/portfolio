@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<title>Srinivas T.P | Azure Virtual Desktop & Cloud Engineer</title>
+<meta name="description" content="Azure Cloud Engineer specializing in Azure Virtual Desktop, Automation, FSLogix, MSIX App Attach, DevOps, and Enterprise Cloud Architecture.">
+<meta name="keywords" content="Azure Virtual Desktop, AVD Engineer, Azure Cloud Engineer, DevOps, FSLogix, MSIX App Attach, Azure Automation">
+<meta name="author" content="Srinivas T.P">
+
+<!-- Open Graph (LinkedIn / Social Sharing) -->
+<meta property="og:title" content="Srinivas T.P | Azure Cloud Engineer">
+<meta property="og:description" content="Expert in Azure Virtual Desktop, Automation, DevOps & Enterprise Cloud Solutions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com">
+<meta property="og:image" content="preview-image.png">
+
+<!-- Favicon -->
+<link rel="icon" href="favicon.ico">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #00ffff;
+    --glass-bg: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+/* Background Glow */
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,255,255,0.25), transparent 60%);
+    top: -200px;
+    right: -200px;
+    z-index: -1;
+    animation: float 8s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(40px); }
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    backdrop-filter: blur(20px);
+    background: rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: var(--primary);
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Sections */
+section {
+    padding: 120px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+}
+
+/* Glass Cards */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    padding: 40px;
+    transition: 0.4s ease;
+}
+
+.glass:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+}
+
+.hero span {
+    color: var(--primary);
+}
+
+.hero p {
+    margin-top: 20px;
+    max-width: 600px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    border-radius: 40px;
+    background: linear-gradient(45deg, var(--primary), #00bcd4);
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0,255,255,0.6);
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.6;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    nav ul {
+        gap: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Srinivas T.P</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Hi, I'm <span>Srinivas</span></h1>
+        <p>
+            Azure Cloud & Virtual Desktop Engineer specializing in Azure Virtual Desktop (AVD),
+            Automation Runbooks, FSLogix, MSIX App Attach, DevOps pipelines,
+            and enterprise multi-region cloud deployments.
+        </p>
+        <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="glass">
+        <p>
+            Experienced in enterprise AVD architecture, autoscaling strategies,
+            Azure Monitor & Log Analytics dashboards, Entra ID Conditional Access,
+            and automation using Azure Image Builder and DevOps.
+            Passionate about scalable, secure and cost-efficient cloud solutions.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Core Expertise</h2>
+    <div class="grid">
+        <div class="glass"><h3>Azure Virtual Desktop</h3><p>Multi-region deployments & host optimization</p></div>
+        <div class="glass"><h3>Automation</h3><p>Runbooks, CPU-based VM resizing, CI/CD pipelines</p></div>
+        <div class="glass"><h3>Security & Identity</h3><p>Entra ID Join & Conditional Access</p></div>
+        <div class="glass"><h3>Application Management</h3><p>MSIX App Attach & FSLogix</p></div>
+        <div class="glass"><h3>Monitoring</h3><p>Azure Monitor & custom KQL dashboards</p></div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="grid">
+        <div class="glass"><h3>HCL Technologies</h3><p>2022 – 2023</p></div>
+        <div class="glass"><h3>All Scripts India Pvt. Ltd</h3><p>2021 – 2022</p></div>
+        <div class="glass"><h3>Protera Technologies</h3><p>2021</p></div>
+        <div class="glass"><h3>Wipro Technologies</h3><p>2018 – 2021</p></div>
+        <div class="glass"><h3>ILab's</h3><p>2014 – 2018</p></div>
+        <div class="glass"><h3>Value Labs</h3><p>2013 – 2014</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="glass">
+        <p>Open to Azure Cloud, AVD Optimization & Automation projects.</p>
+        <a href="mailto:your-email@example.com" class="btn">Send Email</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Srinivas T.P | Azure Cloud Engineer
+</footer>
+
+</body>
+</html>
